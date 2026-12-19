@@ -1,3 +1,6 @@
+> **适配 OpenHarmony 分支**：`OpenHarmony_MobileOS_7.0.2`  
+> **该分支最后提交记录（manifest）**：`b21c1592fa97449910393f232cb33e11964c0075`（2026-12-10，`init OpenHarmony_MobileOS_7.0.2`）
+
 # Linux 6.6 msm8916-mainline（OpenHarmony 7 / Lenovo wt86528 适配）
 
 本仓库是 Lenovo K31-T3 / A6010（Wingtech WT86528，Qualcomm MSM8916）使用的 Linux 6.6
