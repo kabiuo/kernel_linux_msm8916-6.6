@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * 32-bit (AArch32) build of the wt86528 board DTS.  Reuse the arm64 board
+ * description (panel, touch, regulators) and override the CPU bring-up with
+ * the Qualcomm ACC/APCS method supported by arch/arm/mach-qcom/platsmp.c.
+ */
+#include "arm64/qcom/msm8916-wingtech-wt86528.dts"
+#include "qcom-msm8916-smp.dtsi"
